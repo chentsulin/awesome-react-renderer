@@ -151,6 +151,7 @@ If you want to contribute to this list (please do), send me a pull request.
 * [react-xpress](https://github.com/gigantz/react-xpress) - React for building Node.js server.
 * [React-Minecraft](https://github.com/bufferhead-code/react-minecraft) - Create Minecraft builds using React.js components
 * [Rekube](https://github.com/cah4a/rekube) - Render Kubernetes configuration with components
+* [react-node-insim](https://github.com/simbroadcasts/react-node-insim) - React renderer for in-game InSim buttons for [Live for Speed](https://www.lfs.net/).
 * [Takumi](https://github.com/kane50613/takumi) - Render React components to PNG.
 
 <a name="learn" />
