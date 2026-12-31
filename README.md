@@ -60,6 +60,7 @@ If you want to contribute to this list (please do), send me a pull request.
 * [React NodeGUI](https://github.com/nodegui/react-nodegui) - Build performant, native and cross-platform desktop applications with native React + powerful CSS like styling.🚀
 * [react-gtk](https://github.com/codejamninja/react-gtk) - React Native renderer for gtk powered cross platform desktop applications that run on OSX, Linux and Windows.
 * [react-qml](https://github.com/longseespace/react-qml) - Build native, high-performance, cross-platform applications (desktop and mobile) through a React (and/or QML) syntax.
+* [gtkx](https://gtkx.dev) - Native Linux application development for the modern age.
 
 <a name="mobile" />
 
@@ -111,6 +112,7 @@ If you want to contribute to this list (please do), send me a pull request.
 * [redocx](https://github.com/nitin42/redocx) - Create word documents using React.
 * [react-fs-renderer](https://github.com/ericvicenti/react-fs-renderer) - Declaratively render a tree of files with JSX.
 * [fileable](https://github.com/johnhenry/fileable) - Render file trees using JSX Templates.
+* [react-tf](https://github.com/dmk/react-tf) - Render Terraform HCL code using JSX Templates.
 
 <a name="design" />
 
@@ -133,7 +135,8 @@ If you want to contribute to this list (please do), send me a pull request.
 * [urban-bot](https://github.com/urban-bot/urban-bot) - React for creating chatbots for any messengers (Telegram, Facebook, Slack, ...).
 * [phelia](https://github.com/maxchehab/phelia) - A reactive Slack application framework.
 * [react-slack-renderer](https://github.com/CentaurWarchief/react-slack-renderer) - render Slack messages using React.
-* [reacord](https://github.com/itsMapleLeaf/reacord) - Create interactive Discord messages using React. 
+* [reacord](https://github.com/itsMapleLeaf/reacord) - Create interactive Discord messages using React.
+* [discord-jsx-renderer](https://github.com/deniz-blue/discordjsx) - React for discord.js (components v2)
 
 <a name="miscellaneous" />
 
@@ -148,6 +151,7 @@ If you want to contribute to this list (please do), send me a pull request.
 * [react-xpress](https://github.com/gigantz/react-xpress) - React for building Node.js server.
 * [React-Minecraft](https://github.com/bufferhead-code/react-minecraft) - Create Minecraft builds using React.js components
 * [react-node-insim](https://github.com/simbroadcasts/react-node-insim) - React renderer for in-game InSim buttons for [Live for Speed](https://www.lfs.net/).
+* [Takumi](https://github.com/kane50613/takumi) - Render React components to PNG.
 
 <a name="learn" />
 
